@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>np总攻_角色设定与创作解析_人物塑造与故事观点</title>
+<meta name="description" content="np总攻主题品牌站，聚焦角色设定、人物气场、关系张力与创作解析，提供观点笔记、创作工具与常见问答，呈现成熟多主角叙事视角与表达方法。">
+<meta name="keywords" content="np总攻,角色设定,人物塑造,关系张力,创作解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#5b3ea8;
+  --brand-2:#8b6cf0;
+  --brand-soft:#efe9ff;
+  --accent:#c4457f;
+  --ink:#211b2d;
+  --ink-2:#4a4358;
+  --line:#e3ddeb;
+  --paper:#f8f6fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(50,25,100,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.05em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-block;width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);
+  font-size:1rem;padding:.42rem .8rem;border-radius:10px;cursor:pointer;font-weight:700;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .72rem;border-radius:10px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus,.main-nav a.active{background:var(--brand-soft);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2b1a5c 0%,#5b3ea8 55%,#8b4a8d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(60% 80% at 85% 10%,rgba(255,255,255,.22),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,1.4rem + 2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800}
+.hero .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:99px}
+.hero p{color:rgba(255,255,255,.9);max-width:38em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.95rem;
+  padding:.68rem 1.2rem;border-radius:12px;cursor:pointer;border:1px solid transparent;
+  transition:transform .16s,box-shadow .16s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);color:var(--brand)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(20,5,50,.45);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats b{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats small{color:rgba(255,255,255,.78)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,1.15rem + 1.1vw,2rem);margin:.2rem 0 .5rem;font-weight:800}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(60,30,120,.16);border-color:#cfc2ec}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.06rem;font-weight:800;line-height:1.4}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,var(--brand-soft),#f6eefc)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:800;padding:.16rem .6rem;border-radius:99px;
+  background:var(--brand-soft);color:var(--brand);align-self:flex-start;
+}
+.badge.accent{background:#fdeaf3;color:var(--accent)}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-weight:700;font-size:.86rem;
+  padding:.42rem .92rem;border-radius:99px;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.48rem .8rem;font-size:.9rem;
+  font-family:inherit;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(139,108,240,.18)}
+.filter-feedback{font-size:.86rem;color:var(--ink-2);min-height:1.4em;margin-bottom:1rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 0}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split.reverse .media{order:2}
+.split .media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);margin:.3rem 0 .8rem;font-weight:800}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;color:#fff;
+  background:var(--brand);border-radius:50%;
+}
+
+/* quotes / insights */
+.insight-list{display:grid;gap:1rem}
+.insight{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:14px;padding:1.05rem 1.2rem;box-shadow:var(--shadow);
+}
+.insight h3{margin:0 0 .35rem;font-size:1.02rem;font-weight:800}
+.insight p{margin:0;color:var(--ink-2);font-size:.94rem}
+.insight .meta{font-size:.78rem;color:#8a82a0;margin-top:.5rem}
+
+/* interactions */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.38rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.36rem .82rem;font-size:.84rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[aria-pressed="true"].like{background:#fdeaf3;border-color:var(--accent);color:var(--accent)}
+.icon-btn[aria-pressed="true"].save{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:800;
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;color:var(--ink);
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* editorial / news */
+.editorial{
+  background:linear-gradient(180deg,#ffffff 0%,#f2ecff 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.news-list{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news:hover{border-color:#cfc2ec;box-shadow:var(--shadow)}
+.news .date{
+  font-weight:800;color:var(--brand);font-size:.84rem;line-height:1.4;text-align:center;
+  background:var(--brand-soft);border-radius:10px;padding:.35rem .55rem;min-width:3.6rem;
+}
+.news h3{margin:0 0 .25rem;font-size:1rem}
+.news p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#2b1a5c,#5b3ea8);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 20px 50px rgba(35,12,80,.3);
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.4rem,1.15rem + 1vw,2rem);font-weight:800}
+.cta-band p{color:rgba(255,255,255,.88);max-width:42em;margin:0 auto 1.4rem}
+
+/* author modal */
+.modal{
+  position:fixed;inset:0;background:rgba(24,12,48,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:80;backdrop-filter:blur(4px);
+}
+.modal.open{display:flex}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(20,5,50,.4);position:relative;max-height:88vh;overflow:auto;
+}
+.modal-card h3{margin:.2rem 0 .6rem;font-size:1.2rem}
+.modal-card p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-soft);color:var(--brand);
+  width:2rem;height:2rem;border-radius:50%;font-size:1rem;font-weight:800;cursor:pointer;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:#2b1a5c;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:700;
+  box-shadow:0 12px 30px rgba(20,5,50,.35);opacity:0;transition:transform .3s,opacity .3s;z-index:90;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#241a3a;color:#d9d2ea;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;font-weight:800}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfc6e6}
+.site-footer a:hover{color:#fff}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#a99fc4;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .split.reverse .media{order:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .cta-band{padding:1.8rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="np总攻 首页"><span aria-hidden="true"></span>np总攻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌主张</a></li>
+        <li><a href="#roles">角色图谱</a></li>
+        <li><a href="#method">创作方法</a></li>
+        <li><a href="#cases">案例解析</a></li>
+        <li><a href="#insights">观点笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">角色设定 · 关系张力 · 叙事表达</span>
+        <h1>np总攻：让多主角叙事拥有清晰气场与稳定秩序</h1>
+        <p>np总攻不是一句简单的标签，而是一套关于气场、主导感与关系张力的创作语言。我们围绕角色设定、人物弧光、场景调度与视角转换，梳理成熟的多主角叙事方法，帮助创作者把抽象的主张落成可读、可信、可延续的故事骨架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">查看角色图谱</a>
+          <a class="btn btn-ghost" href="#method">阅读创作方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><small>创作维度</small></div>
+          <div><b>28</b><small>角色样本</small></div>
+          <div><b>120+</b><small>观点笔记</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="夜色中的山脊与星光，象征np总攻叙事中的气场与秩序感" width="1200" height="800" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Brand Proposition</span>
+        <h2>我们如何看待 np总攻</h2>
+        <p>在人物关系密集的故事里，主导感并不等于压制，而是让每个角色在既有位置上发光。np总攻的核心，是气场与边界感的平衡：既能撑起场面，也留出对手的呼吸空间。我们把这套主张拆成可练习的六个维度，让设定不再停留在形容词。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1533106418989-88406c7cc8ca?auto=format&fit=crop&w=800&q=70" alt="人物站在窗前整理衣领的侧影，体现np总攻角色设定中的沉稳气场" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">气场</span>
+            <h3>气场先行，动机随后</h3>
+            <p>角色的第一印象来自姿态、语速与视线，而非台词长度。先用行为建立主导感，再用动机解释它，读者才会信任 np总攻的角色设定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="多人围坐讨论的场景，呈现np总攻人物关系中平等而紧绷的张力" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">关系</span>
+            <h3>张力来自清晰的边界</h3>
+            <p>主导者与配角之间需要看不见的分寸线。跨越边界要有代价，守住边界要有理由，np总攻关系张力才能长久维持。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="晨光穿过树林的道路，象征np总攻人物塑造中持续推进的成长路径" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge accent">成长</span>
+            <h3>强势角色也需要弧光</h3>
+            <p>若主导者始终无懈可击，故事会失重。安排一次判断失误与一次主动修正，np总攻式人物塑造才有真实的重量。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Character Atlas</span>
+        <h2>np总攻角色图谱：八类典型设定</h2>
+        <p>以下角色样本来自长期整理的人物档案库，按主导方式与关系位置分类。点击标签筛选，或在搜索框中输入关键词过滤，快速定位需要的 np总攻角色原型。</p>
+      </div>
+      <div class="filters">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="气场" aria-pressed="false">气场型</button>
+        <button class="chip" data-tag="谋略" aria-pressed="false">谋略型</button>
+        <button class="chip" data-tag="温柔" aria-pressed="false">温柔型</button>
+        <button class="chip" data-tag="反差" aria-pressed="false">反差型</button>
+        <div class="search-box">
+          <label for="roleSearch" class="sr-only" style="position:absolute;left:-999px">搜索角色</label>
+          <input id="roleSearch" type="search" placeholder="搜索角色设定关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-feedback" id="filterFeedback" aria-live="polite"></p>
+      <div class="grid grid-4" id="roleGrid">
+        <article class="card role-card" data-tags="气场">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="穿深色外套的青年男性正面半身像，对应np总攻气场型角色" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">气场型</span>
+            <h3>沉默统帅</h3>
+            <p>话少、决策快，进入房间时的站位决定全场重心。适合开场即建立秩序的场景，需要靠细节动作避免脸谱化。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">42</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="谋略">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="女性侧身思考的肖像，对应np总攻谋略型角色设定" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">谋略型</span>
+            <h3>棋盘执子者</h3>
+            <p>把对话当作战术，永远留一条后手。她的主导感来自信息差与节奏控制，冲突时更愿意用提问收网。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">58</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="温柔">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=700&q=70" alt="暖色光线下微笑的女性肖像，对应np总攻温柔型角色" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">温柔型</span>
+            <h3>柔韧的锚点</h3>
+            <p>不以音量取胜，靠稳定情绪承接他人崩溃。这类 np总攻 设定最难写也最动人，关键是让温柔带有明确立场。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">36</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="反差">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=70" alt="低头整理袖口的男性特写，对应np总攻反差型人物塑造" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge accent">反差型</span>
+            <h3>锋利的外壳</h3>
+            <p>台前冷硬，台后会给同伴留灯。反差不是噱头，而是让人物立体化的杠杆，需要提前埋一次不经意的照顾动作。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">61</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="气场 反差">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="站在窗边的成熟男性半身像，展现np总攻气场与反差并存的气质" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">气场型</span>
+            <h3>镇定舵手</h3>
+            <p>危机中语速不变，习惯用最低音量下达命令。适合承担多线叙事的收束职责，用沉默为他人让出表达空间。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">47</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="谋略 温柔">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="手持笔记本的女性肖像，对应np总攻谋略与温柔并存的角色" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">谋略型</span>
+            <h3>记录者</h3>
+            <p>习惯先听再判，把每个人的诉求记在纸上。她的掌控感是温和的、累积的，往往在最后一刻才亮出底牌。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">29</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="气场">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=70" alt="正面直视镜头的男性肖像，体现np总攻人物设定的直接与坦率" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">气场型</span>
+            <h3>直球型</h3>
+            <p>把话说在明面上，不绕弯，不试探。适合需要快速推进节奏的章节，冲突点清晰，读者代入成本低。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">33</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card role-card" data-tags="反差 温柔">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="逆光下的女性侧脸，对应np总攻反差型与温柔型结合的人物" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge accent">反差型</span>
+            <h3>夜行灯</h3>
+            <p>白天守规矩，夜里重新定义规则。她的主导感藏在取舍中：什么时候出手，什么时候放手，都比台词更有力量。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">赞 <span class="count">54</span></button>
+              <button class="icon-btn save" data-save aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=70" alt="团队在桌前讨论故事大纲，对应np总攻创作方法中的协作推演" loading="lazy">
+        </div>
+        <div>
+          <span class="tagline">Method</span>
+          <h2>把 np总攻 写成可操作的四步框架</h2>
+          <p>设定之所以常常落空，是因为它停留在描述而非行动。我们建议在写作前完成四步推演：确定主导方式、划定关系边界、安排一次失衡、收束一次回流。每一步都对应具体场景，而不是抽象标签。</p>
+          <ul class="checklist">
+            <li>主导方式：用站位、语速、沉默时长三个可观测指标定义气场。</li>
+            <li>关系边界：为每个配角写一句“不可退让的底线”，避免全员顺从。</li>
+            <li>失衡设计：在故事中段安排一次主导者判断失误，制造真实风险。</li>
+            <li>回流收束：让被压制的角色选择留下或离开，给出主动性回应。</li>
+          </ul>
+          <div class="interact-bar" style="margin-top:1.2rem">
+            <button class="icon-btn" id="copyLink">复制本页链接</button>
+            <button class="icon-btn" id="openAuthor">查看顾问信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="editorial">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Case Studies</span>
+        <h2>案例解析：三段关系如何撑起一个主导者</h2>
+        <p>以下三段案例来自人物档案中的真实设定拆解，涵盖职场、同门与家族三种关系结构。它们的共同点在于：np总攻角色的权力并非凭空获得，而是被关系反复确认、质疑与重建。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="明亮办公室内团队会议场景，对应np总攻职场关系案例" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">职场关系</span>
+            <h3>会议室里的音量战</h3>
+            <p>主导者在讨论升温时反而降低音量，用一次复述对方的观点稳住局面。这段设计证明 np总攻 的力量往往来自倾听后的精准回应，而不是压倒性表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="两人并坐在长椅上交流，对应np总攻同门关系案例" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">同门关系</span>
+            <h3>训练场上的让位</h3>
+            <p>强者主动让出一次出手机会，把难题交给后辈。主导感并未削弱，反而因承担后果而更清晰。这类场景适合表现 np总攻 人物塑造中的责任感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="夜晚亮灯的住宅客厅，对应np总攻家族关系案例" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge accent">家族关系</span>
+            <h3>饭桌上的沉默</h3>
+            <p>家族叙事里的主导者不靠宣言，而靠在关键时刻为他人挡下质问。一次沉默胜过十句解释，角色关系张力由此完成闭环。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Notes</span>
+        <h2>观点笔记与近期观察</h2>
+        <p>我们持续记录与 np总攻 话题相关的角色评价、结构观察与场景实验，内容按时间倒序排列，便于追索设定思路的演变过程。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="news-list">
+          <article class="news">
+            <div class="date">12/03</div>
+            <div>
+              <h3>为什么主导者需要一个“失效瞬间”</h3>
+              <p>当角色永远正确，关系就失去张力。一次被现实反驳的判断，能让主角从标签变成人，也让后续的权威更有依据。</p>
+            </div>
+          </article>
+          <article class="news">
+            <div class="date">11/26</div>
+            <div>
+              <h3>配角不是背景：三条给对手留空间的写法</h3>
+              <p>给每个对手安排一项主角不具备的能力，主导者就有了必须依赖他人的理由，人物关系因此从单向变为互动。</p>
+            </div>
+          </article>
+          <article class="news">
+            <div class="date">11/18</div>
+            <div>
+              <h3>从对话节奏判断气场的可靠性</h3>
+              <p>连续短句塑造压迫，长短交替塑造从容，停顿位置决定话语的分量。气场的可信度，往往藏在这些微小节奏里。</p>
+            </div>
+          </article>
+          <article class="news">
+            <div class="date">11/09</div>
+            <div>
+              <h3>多主角叙事的视角切换纪律</h3>
+              <p>频繁切换视角会让主导者失去重心。建议在同一场景内只保留一个观察窗口，让其他角色的心理通过行为外显。</p>
+            </div>
+          </article>
+        </div>
+        <div class="insight-list">
+          <article class="insight">
+            <h3>观察：主导感的强弱与场景大小成反比</h3>
+            <p>空间越小，越考验角色的细节控制力。电梯、走廊、车内的三分钟，往往比广场上的演说更能说明谁是中心。</p>
+            <div class="meta">整理：人物档案组 · 场景样本 12 例</div>
+          </article>
+          <article class="insight">
+            <h3>观察：柔和语气不等于退让</h3>
+            <p>温柔型主导者用确认代替命令，用提问代替否定，但结论依然由她给出。语气是外壳，决策权才是内核。</p>
+            <div class="meta">整理：人物档案组 · 对话样本 9 例</div>
+          </article>
+          <article class="insight">
+            <h3>观察：反差的埋点应当早于揭晓</h3>
+            <p>揭晓前埋一个被忽略的小动作，读者回看时才会产生“原来如此”的满足感，人物立体度也随之上升。</p>
+            <div class="meta">整理：人物档案组 · 转折样本 15 例</div>
+          </article>
+          <article class="insight">
+            <h3>观察：关系张力需要可验证的边界</h3>
+            <p>边界必须被试探一次，再被确认一次。只有可验证的边界，才能产生真正的紧张感与信任感。</p>
+            <div class="meta">整理：人物档案组 · 关系样本 11 例</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于 np总攻 的常见问题</h2>
+        <p>以下问题整理自读者与创作者的来信，点击标题即可展开查看。若仍有疑问，可通过页脚的联系方式告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">np总攻 这个标签与普通强势角色有什么区别？</button>
+          <div class="faq-a">普通强势强调的是力量或态度，np总攻强调的是结构位置：在多个角色的关系网里，仍能保持决策主导权与情绪稳定性。前者可以在独角戏中成立，后者必须依赖对手的回应才能被验证，因此更强调关系写法与场景调度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何避免主导者变成工具化的“万能人”？</button>
+          <div class="faq-a">给角色设定明确的代价与盲区。能力越强，越需要一次失误与一次依赖他人的选择。读者认可的是有代价的强大，而不是没有成本的正确。建议在故事前三分之一处就安排一次未达预期的行动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配角需要多大的戏份，才不算喧宾夺主？</button>
+          <div class="faq-a">可以用“底线测试”判断：每个配角至少持有一句不可退让的立场。只要这句立场被认真对待，配角就不会沦为背景板，主导者也没有被削弱，关系会显得更真实。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多视角写作时，怎样保持主导感的连贯？</button>
+          <div class="faq-a">建议使用固定观察窗口：在同一场景内由一个视角叙述，其余角色的想法通过对话、动作与停顿外显。跨场景时再切换视角，并在切换处留一个共同物件或共同事件作为锚点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">角色气场可以靠外貌描写建立吗？</button>
+          <div class="faq-a">外貌只是入口，不能作为唯一依据。可靠的做法是先写三个行为细节，例如说话前的停顿、随手整理物品的习惯、被提问时的回应顺序，再补一句外貌。行为先于描述，气场才站得住。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="tagline" style="color:#d7c9ff">Join the Notes</span>
+        <h2>把你的 np总攻 设定交给我们拆解</h2>
+        <p>无论是一个气场片段、一段冲突对话，还是一份完整人物档案，都欢迎投稿。我们会从主导方式、边界设计、失衡与回流四个角度给出具体建议。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="submitOpen">投稿入口</button>
+          <a class="btn btn-ghost" href="#roles">回到角色图谱</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>np总攻</h4>
+        <p style="margin:.2rem 0 0;font-size:.92rem">围绕角色设定、人物塑造与关系张力的创作观察站，持续输出可实践的叙事方法与人物档案。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">品牌主张</a></li>
+          <li><a href="#roles">角色图谱</a></li>
+          <li><a href="#method">创作方法</a></li>
+          <li><a href="#cases">案例解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观点与问答</h4>
+        <ul>
+          <li><a href="#insights">观点笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#top">投稿说明</a></li>
+          <li><a href="#top">内容合作</a></li>
+          <li><a href="#top">资料纠错</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 np总攻 · 角色设定与人物塑造观察站</span>
+      <span>页面内容为创作方法整理，用于写作参考与交流。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="authorClose" aria-label="关闭">×</button>
+    <span class="badge">顾问信息</span>
+    <h3 id="authorTitle">林见川 · 叙事结构顾问</h3>
+    <p>长期整理多主角人物档案，专注气场呈现、关系边界与视角调度。累计拆解人物设定样本三百余份，参与多部群像题材的设定打磨。</p>
+    <p>擅长方向：主导型角色的可信度建设、对手戏的信息差设计、冲突场景的收束方式。</p>
+    <p style="font-size:.82rem;color:#8a82a0">如需设定建议，可在投稿入口留下你的角色摘要。</p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="submitClose" aria-label="关闭">×</button>
+    <span class="badge accent">投稿入口</span>
+    <h3 id="submitTitle">提交你的 np总攻 设定片段</h3>
+    <p>填写角色摘要与一个关键场景，我们会在一周内通过站内方式回复拆解意见。</p>
+    <form id="submitForm" style="display:grid;gap:.7rem;margin-top:.8rem">
+      <label for="subName" style="font-weight:700;font-size:.9rem">角色名称</label>
+      <input id="subName" required placeholder="例如：会议室的沉默统帅" style="border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-family:inherit">
+      <label for="subText" style="font-weight:700;font-size:.9rem">设定摘要</label>
+      <textarea id="subText" rows="4" required placeholder="用三到五句话描述角色的主导方式与一段关键冲突" style="border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-family:inherit"></textarea>
+      <button class="btn btn-primary" type="submit" style="justify-content:center">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var mainNav=document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"){mainNav.classList.remove("open");navToggle.setAttribute("aria-expanded","false");}
+  });
+
+  /* 当前导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute("href"));}).filter(Boolean);
+  function highlight(){
+    var y=window.scrollY+140;
+    var current=sections[0];
+    sections.forEach(function(s){if(s.offsetTop<=y){current=s;}});
+    navLinks.forEach(function(a){
+      a.classList.toggle("active",a.getAttribute("href")==="#"+current.id);
+    });
+  }
+  window.addEventListener("scroll",highlight,{passive:true});
+  highlight();
+
+  /* 筛选与搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards=Array.prototype.slice.call(document.querySelectorAll(".role-card"));
+  var searchInput=document.getElementById("roleSearch");
+  var feedback=document.getElementById("filterFeedback");
+  var roleGrid=document.getElementById("roleGrid");
+  var activeTag="all";
+
+  function applyFilter(){
+    var q=(searchInput.value||"").trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute("data-tags")||"";
+      var text=(card.textContent||"").toLowerCase();
+      var tagOk=(activeTag==="all")||tags.indexOf(activeTag)>-1;
+      var qOk=(q==="")||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?"":"none";
+      if(show)shown++;
+    });
+    var old=document.getElementById("noResult");
+    if(old)old.remove();
+    if(shown===0){
+      var empty=document.createElement("p");
+      empty.className="empty";
+      empty.id="noResult";
+      empty.textContent="没有匹配的角色设定，试试更换关键词或清空筛选条件。";
+      roleGrid.appendChild(empty);
+      feedback.textContent="当前筛选结果：0 个角色设定。";
+    }else{
+      feedback.textContent="当前筛选结果："+shown+" 个角色设定。";
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener("click",function(){
+      chips.forEach(function(c){c.setAttribute("aria-pressed","false");});
+      chip.setAttribute("aria-pressed","true");
+      activeTag=chip.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input",applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.addEventListener("click",function(e){
+    var likeBtn=e.target.closest("[data-like]");
+    if(likeBtn){
+      var pressed=likeBtn.getAttribute("aria-pressed")==="true";
+      var countEl=likeBtn.querySelector(".count");
+      var n=parseInt(countEl.textContent,10);
+      if(pressed){countEl.textContent=n-1;likeBtn.setAttribute("aria-pressed","false");}
+      else{countEl.textContent=n+1;likeBtn.setAttribute("aria-pressed","true");toast("已点赞，感谢你的反馈");}
+      return;
+    }
+    var saveBtn=e.target.closest("[data-save]");
+    if(saveBtn){
+      var saved=saveBtn.getAttribute("aria-pressed")==="true";
+      saveBtn.setAttribute("aria-pressed",saved?"false":"true");
+      saveBtn.textContent=saved?"收藏":"已收藏";
+      toast(saved?"已取消收藏":"已加入角色档案收藏");
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-q"),function(q){
+    q.addEventListener("click",function(){
+      var open=q.getAttribute("aria-expanded")==="true";
+      q.setAttribute("aria-expanded",open?"false":"true");
+      var panel=q.nextElementSibling;
+      panel.classList.toggle("open",!open);
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(el){el.classList.add("open");el.querySelector("button").focus();}
+  function closeModal(el){el.classList.remove("open");}
+  var authorModal=document.getElementById("authorModal");
+  var submitModal=document.getElementById("submitModal");
+  document.getElementById("openAuthor").addEventListener("click",function(){openModal(authorModal);});
+  document.getElementById("authorClose").addEventListener("click",function(){closeModal(authorModal);});
+  document.getElementById("submitOpen").addEventListener("click",function(){openModal(submitModal);});
+  document.getElementById("submitClose").addEventListener("click",function(){closeModal(submitModal);});
+  [authorModal,submitModal].forEach(function(m){
+    m.addEventListener("click",function(e){if(e.target===m)closeModal(m);});
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){closeModal(authorModal);closeModal(submitModal);}
+  });
+
+  /* 投稿表单 */
+  document.getElementById("submitForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    toast("投稿已收到，我们会尽快回复拆解意见");
+    this.reset();
+  });
+
+  /* 复制链接 */
+  var toastEl=document.getElementById("toast");
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove("show");},2200);
+  }
+  document.getElementById("copyLink").addEventListener("click",function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast("页面链接已复制");},function(){toast("复制失败，请手动复制地址栏链接");});
+    }else{
+      toast("当前环境不支持自动复制，请手动复制地址栏链接");
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"np总攻",
+  "url":"https://example.com/np-zonggong/",
+  "description":"np总攻主题品牌站，聚焦角色设定、人物气场、关系张力与创作解析，提供观点笔记、创作工具与常见问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"np总攻 角色设定与人物塑造观察站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/np-zonggong/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
