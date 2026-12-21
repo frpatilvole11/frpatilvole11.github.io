@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>囚隐_囚隐空间设计工作室_囚隐美学与隐居生活指南</title>
+<meta name="description" content="囚隐是专注私密隐居空间的设计品牌，提供囚隐住宅改造、囚隐美学研究与囚隐生活方式内容，让城市人拥有可退可藏的精神居所。">
+<meta name="keywords" content="囚隐,囚隐空间设计,囚隐美学,隐居生活,私密居所">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qiuyn.example/">
+<meta property="og:title" content="囚隐_囚隐空间设计工作室_囚隐美学与隐居生活指南">
+<meta property="og:description" content="囚隐品牌官网：以边界、光与静默为核心，打造可退可藏的私密居所。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141b24">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.qiuyn.example/#org",
+      "name": "囚隐",
+      "alternateName": "囚隐空间设计工作室",
+      "url": "https://www.qiuyn.example/",
+      "description": "囚隐是专注私密隐居空间的设计品牌，提供囚隐住宅改造、囚隐美学与隐居生活方式内容。",
+      "foundingDate": "2016",
+      "areaServed": "中国",
+      "email": "hello@qiuyn.example",
+      "telephone": "+86-400-820-1602"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.qiuyn.example/#site",
+      "url": "https://www.qiuyn.example/",
+      "name": "囚隐",
+      "publisher": { "@id": "https://www.qiuyn.example/#org" },
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#141b24;
+  --ink-soft:#33404f;
+  --slate:#5c6b7a;
+  --line:#d8dee6;
+  --paper:#f4f6f8;
+  --paper-2:#eaeef2;
+  --accent:#3c6e71;
+  --accent-2:#c57b48;
+  --accent-3:#6b4e8b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,27,36,.10);
+  --shadow-sm:0 4px 14px rgba(20,27,36,.08);
+  --maxw:1180px;
+  --fs-base:clamp(15px,1.05vw,17px);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  font-size:var(--fs-base);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{color:var(--accent-2);}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--accent);color:#fff;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,248,.92);
+  backdrop-filter:saturate(150%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.22em;
+  color:var(--ink);display:inline-flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;
+  background:linear-gradient(135deg,var(--accent),var(--ink));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;letter-spacing:0;
+}
+.logo small{font-size:.62rem;letter-spacing:.28em;color:var(--slate);font-weight:500;}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle[aria-expanded="true"]{background:var(--accent);color:#fff;border-color:var(--accent);}
+.main-nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;}
+.main-nav a{
+  color:var(--ink-soft);font-size:.92rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--paper-2);color:var(--accent);}
+.header-cta{
+  background:var(--ink);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1rem;font-size:.9rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--accent);transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 90% at 80% 0%,rgba(60,110,113,.30),transparent 60%),
+             linear-gradient(160deg,#141b24 0%,#1e2a36 55%,#2b3947 100%);
+  color:#eef2f5;padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(197,123,72,.8),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.22;margin:.6rem 0 0;letter-spacing:.02em;
+}
+.hero h1 span{color:#f0b98a;}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;
+  color:#9fd0c9;border:1px solid rgba(159,208,201,.45);border-radius:999px;padding:.3rem .9rem;
+}
+.hero p{color:#c8d3dd;max-width:44rem;margin:1.1rem 0 1.8rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  border-radius:11px;padding:.75rem 1.35rem;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent-2);color:#1a1206;font-weight:700;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(197,123,72,.35);}
+.btn-ghost{background:transparent;color:#eef2f5;border-color:rgba(238,242,245,.4);}
+.btn-ghost:hover{background:rgba(238,242,245,.12);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(238,242,245,.16);
+  box-shadow:0 24px 50px rgba(0,0,0,.35);background:#0f151c;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{border-left:2px solid rgba(197,123,72,.75);padding-left:.8rem;}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff;letter-spacing:.02em;}
+.hero-stats span{font-size:.8rem;color:#a9b6c2;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:52rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  font-size:.75rem;letter-spacing:.28em;color:var(--accent);text-transform:uppercase;font-weight:700;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.15rem);line-height:1.35;margin:.4rem 0 .7rem;}
+.section-head p{color:var(--slate);margin:0;}
+
+.alt-bg{background:linear-gradient(180deg,var(--paper-2),var(--paper));}
+.dark-bg{background:linear-gradient(165deg,#182029,#243340);color:#e7eef3;}
+.dark-bg .section-head h2{color:#fff;}
+.dark-bg .section-head p{color:#aebbc7;}
+.dark-bg .section-head .eyebrow{color:#f0b98a;}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c2cdd8;}
+.card h3{font-size:1.12rem;margin:.2rem 0 0;}
+.card p{color:var(--slate);margin:0;font-size:.95rem;}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.1em;
+  background:var(--paper-2);color:var(--accent);padding:.2rem .6rem;border-radius:999px;
+}
+.card-figure{border-radius:12px;overflow:hidden;background:var(--paper-2);aspect-ratio:16/10;}
+.card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-figure img{transform:scale(1.05);}
+
+/* filter & search */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;box-shadow:var(--shadow-sm);margin-bottom:1.6rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:200px;border:1px solid var(--line);border-radius:10px;
+  padding:.65rem .9rem;font-size:.95rem;background:var(--paper);color:var(--ink);
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.is-active{background:var(--accent);color:#fff;border-color:var(--accent);}
+.result-note{font-size:.85rem;color:var(--slate);margin:0 0 1.1rem;}
+.empty-state{
+  display:none;text-align:center;color:var(--slate);border:1px dashed var(--line);
+  border-radius:14px;padding:2rem;background:#fff;
+}
+
+/* article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:grid;grid-template-columns:220px 1fr;gap:0;
+  transition:box-shadow .25s,transform .25s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.article-thumb{background:var(--paper-2);}
+.article-thumb img{width:100%;height:100%;object-fit:cover;min-height:160px;}
+.article-body{padding:1.2rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;}
+.article-body h3{margin:0;font-size:1.15rem;}
+.article-meta{font-size:.8rem;color:var(--slate);display:flex;gap:.8rem;flex-wrap:wrap;}
+.article-body p{margin:0;color:var(--slate);font-size:.94rem;}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--paper);border-radius:9px;
+  padding:.35rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+.mini-btn.is-on{background:var(--accent-2);border-color:var(--accent-2);color:#1a1206;font-weight:700;}
+.mini-btn.is-saved{background:var(--accent-3);border-color:var(--accent-3);color:#fff;}
+.comment-box{
+  display:none;border-top:1px dashed var(--line);margin-top:.6rem;padding-top:.7rem;
+  font-size:.88rem;color:var(--ink-soft);
+}
+.comment-box.open{display:block;animation:fade .25s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+
+/* process timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(231,238,243,.16);
+  border-radius:var(--radius);padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#f0b98a;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.05rem;margin:0 0 .4rem;color:#fff;}
+.step p{font-size:.9rem;color:#aebbc7;margin:0;}
+
+/* philosophy */
+.philo{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.philo-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.quote{
+  border-left:3px solid var(--accent-2);padding:.4rem 0 .4rem 1rem;margin:1.2rem 0;
+  color:var(--ink-soft);font-style:normal;
+}
+.philo ul{padding-left:1.1rem;color:var(--slate);}
+.philo li{margin:.4rem 0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--slate);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;animation:fade .25s ease;}
+
+/* team */
+.team-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;transition:transform .25s,box-shadow .25s;}
+.team-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.team-card img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+.team-card .tc-body{padding:1rem;}
+.team-card h3{margin:0;font-size:1.05rem;}
+.team-card span{font-size:.82rem;color:var(--slate);}
+.team-card button{margin-top:.7rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--accent) 0%,#26514f 60%,var(--ink) 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.9rem);color:#fff;}
+.cta-band p{margin:0;color:#d5e4e1;}
+.cta-band .btn-primary{white-space:nowrap;}
+
+/* footer */
+.site-footer{background:#111820;color:#a9b6c2;padding:3rem 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer a{color:#a9b6c2;font-size:.9rem;display:inline-block;padding:.18rem 0;}
+.site-footer a:hover{color:#f0b98a;}
+.site-footer p{font-size:.88rem;margin:.4rem 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* modal + toast + backtop */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,18,25,.62);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);animation:pop .22s ease;position:relative;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{margin:.2rem 0 .6rem;}
+.modal p{color:var(--slate);font-size:.93rem;}
+.modal .close-x{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:var(--paper-2);
+  border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.modal form{display:grid;gap:.7rem;margin-top:.8rem;}
+.modal label{font-size:.85rem;color:var(--ink-soft);font-weight:600;}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-size:.92rem;font-family:inherit;background:var(--paper);
+}
+.modal textarea{min-height:90px;resize:vertical;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{transform:translateY(-3px);background:var(--ink);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;margin-left:0;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;
+    box-shadow:var(--shadow-sm);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem .8rem;border-radius:8px;}
+  .header-cta{margin-left:0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .philo{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article-thumb img{min-height:190px;}
+  .hero-stats{grid-template-columns:1fr;gap:.8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .toolbar input[type="search"]{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="囚隐 品牌首页">
+      <span class="mark" aria-hidden="true">囚</span>
+      囚隐
+      <small>QIUYIN</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于囚隐</a>
+      <a href="#design">空间设计</a>
+      <a href="#journal">囚隐手记</a>
+      <a href="#flow">合作流程</a>
+      <a href="#team">团队</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="header-cta" id="openApply">预约咨询</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Private Dwelling Studio</span>
+        <h1>囚隐，让城市人拥有一处<span>可退可藏</span>的私密居所</h1>
+        <p>囚隐是一间专注私密隐居空间的设计工作室。我们相信，好的居住空间不是把主人推向喧闹，而是为生活留一扇可以随时关上的门。囚隐以边界、光线与静默为三条线索，重新安排居所里的动线、视线与声音，让退隐成为一种日常能力，而不是一次逃离。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+          <a class="btn btn-ghost" href="#design">查看囚隐空间方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>已交付的囚隐私宅与工作室</span></div>
+          <div><strong>9 年</strong><span>专注隐居空间研究与实践</span></div>
+          <div><strong>4.9 / 5</strong><span>业主对囚隐方案满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1100&q=80"
+             alt="囚隐风格的私密卧室空间，低饱和度灯光与木质隔断构成安静的退隐角落"
+             width="1100" height="760" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About QiuYin</span>
+        <h2>囚隐不是把自己关起来，而是把世界调到合适的音量</h2>
+        <p>囚隐工作室成立于 2016 年，长期为城市住宅、疗愈型民宿、独立书房与小型工作室提供私密空间设计。我们把“囚隐”理解为一种主动的、有分寸的退隐：在有限面积里划定清晰的边界，让居住者重新掌握与外界相处的节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">边界</span>
+          <h3>边界，是囚隐的第一层舒适</h3>
+          <p>门的位置、窗的角度、柜体的厚度，都是边界的语言。囚隐在平面上先回答“谁可以进来、视线停在哪里”，再谈材质与陈设。边界清楚，居所才敢放松。</p>
+        </article>
+        <article class="card">
+          <span class="tag">光线</span>
+          <h3>光，决定退隐之后是清醒还是昏沉</h3>
+          <p>囚隐为白天保留一道硬朗的侧光用于工作，为夜晚准备两层低照度的暖光用于收心。光被分段控制，人的状态就有了转换的余地。</p>
+        </article>
+        <article class="card">
+          <span class="tag">静默</span>
+          <h3>安静可以被设计出来</h3>
+          <p>从门缝的密封条到空调回风口的路径，从木地板下的垫层到墙体的双板构造，囚隐把噪声处理写进施工图，而不是寄托在住户的习惯上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="design">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Spatial Solutions</span>
+        <h2>囚隐空间设计：四类可落地的私密居所方案</h2>
+        <p>不同的生活密度对应不同的囚隐方式。以下方案均已在实际项目中反复验证，可根据户型、采光条件与预算灵活组合。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
+                 alt="囚隐书房方案中的整墙书架与隐藏式折叠桌，浅灰墙面配暖木色台面" width="900" height="560" loading="lazy">
+          </figure>
+          <h3>静默书房型囚隐</h3>
+          <p>为需要长时间专注的自由职业者准备。用一道半高的隔断把书房与客厅分开，视线阻断而声音仍有余量；折叠门关上之后，这里就是一间可以通宵工作的囚隐空间。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80"
+                 alt="囚隐小户型方案中的多功能睡眠区，榻榻米与帘幕营造半开放私密感" width="900" height="560" loading="lazy">
+          </figure>
+          <h3>小户型退藏型囚隐</h3>
+          <p>面积在 40 到 70 平方米之间的城市住宅，最缺的不是房间数量，而是可以独自待着的角落。囚隐用帘幕、移门与地台三种手段制造可开合的私密边界。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=80"
+                 alt="囚隐疗愈型民宿的客房场景，木质墙面、落地窗与单人躺椅构成安静的休憩空间" width="900" height="560" loading="lazy">
+          </figure>
+          <h3>疗愈民宿型囚隐</h3>
+          <p>面向短住客人的私密体验空间。囚隐把入口做成一次缓冲，把床与窗的距离精确到两步之内，让客人在进入房间的三十秒里完成从旅途到安静的状态切换。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
+                 alt="囚隐独立工作室场景，长桌、绿植与可调遮光帘共同构成专注的工作环境" width="900" height="560" loading="lazy">
+          </figure>
+          <h3>独立工作室型囚隐</h3>
+          <p>为创作者、研究者与小规模团队提供的半封闭工作场所。囚隐强调“进得来、坐得住、留不下杂念”：单一路径、单一光源、单一桌面朝向，减少环境带来的额外决策。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-bg" id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How We Work</span>
+        <h2>囚隐的四步工作法：从一次长谈到可验收的图纸</h2>
+        <p>囚隐项目不走“先出效果图再改”的路线，而是把生活习惯先讲清楚，再让空间为它服务。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>深度访谈</h3>
+          <p>记录业主的作息、职业、家庭成员与无法妥协的三件事，形成一份囚隐需求档案，作为后续所有判断的依据。</p>
+        </article>
+        <article class="step">
+          <h3>边界推演</h3>
+          <p>在原始户型上反复推演门、窗、柜体与视线关系，输出两到三套边界方案，明确各自牺牲了什么、换回了什么。</p>
+        </article>
+        <article class="step">
+          <h3>光声选样</h3>
+          <p>到现场测量噪声与日照时段，挑选密封条、玻璃、地毯与灯具的具体型号，确保安静与光线都有可验证的落点。</p>
+        </article>
+        <article class="step">
+          <h3>落地验收</h3>
+          <p>驻场跟进关键节点，在交付前完成夜间灯光试看与关门后声学复测，把囚隐的体验交给业主亲手确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="philosophy">
+    <div class="wrap philo">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="eyebrow">Philosophy</span>
+          <h2>囚隐美学的三个判断标准</h2>
+          <p>我们不用风格标签来评价一个空间，而用三条可以被感受、也可以被检验的标准。</p>
+        </div>
+        <p class="quote">“一间好的囚隐空间，关上门之后，人应该更清楚自己是谁，而不是更想逃到别处去。”</p>
+        <ul>
+          <li><strong>可开关的私密：</strong>私密不是永久的封闭，而是随手可控的状态。</li>
+          <li><strong>可解释的克制：</strong>每一处留白都有理由，不因缺少想法而空着。</li>
+          <li><strong>可维护的材质：</strong>三五年之后依然好打理，才是真正的耐用美学。</li>
+        </ul>
+      </div>
+      <figure class="philo-figure">
+        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1000&q=80"
+             alt="囚隐美学中的室内一角，弧形墙面、单椅与低桌形成克制的静默气氛"
+             width="1000" height="700" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>囚隐手记：关于退隐、边界与安静居住的观察</h2>
+        <p>我们持续记录与囚隐相关的实践与讨论。可用关键词筛选，也可以直接搜索你关心的话题。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="sr-only" for="searchInput">搜索囚隐手记</label>
+        <input id="searchInput" type="search" placeholder="搜索：隔音、帘幕、小户型、夜间照明……" autocomplete="off">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="边界">边界</button>
+          <button class="chip" data-tag="光线">光线</button>
+          <button class="chip" data-tag="声音">声音</button>
+          <button class="chip" data-tag="小户型">小户型</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 篇囚隐手记</p>
+
+      <div class="grid" id="journalList">
+
+        <article class="article" data-tag="边界" data-title="囚隐的第一道门：入口缓冲区为什么值得多花两平米">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80"
+                 alt="囚隐住宅入口缓冲区，换鞋凳、挂衣区与隔断形成进入私密空间前的过渡" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-11-18</span><span>边界</span><span>阅读约 4 分钟</span></div>
+            <h3>囚隐的第一道门：入口缓冲区为什么值得多花两平米</h3>
+            <p>很多住宅的入口一开门就直通客厅，访客与主人的私人生活之间没有任何缓冲。囚隐建议在条件允许时留出两平方米的过渡区，放下一张换鞋凳、一面挂衣墙和一道转身的角度，让进入的动作慢半拍。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="128">赞 128</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>周先生：</strong>我们家入口正好一平米，看完已经在规划把鞋柜换成矮柜加长凳了。</p>
+              <p><strong>囚隐编辑部：</strong>矮柜放鞋、长凳换鞋，视觉高度降下来之后，缓冲感会更明显。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="光线" data-title="囚隐夜间照明：把亮度分成三层，比装更多灯更有效">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1543248939-4296e1fea89b?auto=format&fit=crop&w=600&q=80"
+                 alt="囚隐夜间照明示例，床头暖光壁灯与地面暗藏灯带构成两层低照度光源" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-10-29</span><span>光线</span><span>阅读约 5 分钟</span></div>
+            <h3>囚隐夜间照明：把亮度分成三层，比装更多灯更有效</h3>
+            <p>夜晚的囚隐空间需要的是层次，不是亮度。地面暗藏灯带负责引导行走，桌面与床头承担阅读，墙面洗光提供情绪底色。三层亮度依次降低，人的注意力也会随之收敛。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="96">赞 96</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>林女士：</strong>按这个思路改了卧室夜灯，起夜不再被顶灯晃醒，确实舒服很多。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="声音" data-title="关门之后还能听见什么：囚隐的静音施工清单">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80"
+                 alt="囚隐静音施工细节，门框密封条与双层玻璃窗的近景展示" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-09-26</span><span>声音</span><span>阅读约 6 分钟</span></div>
+            <h3>关门之后还能听见什么：囚隐的静音施工清单</h3>
+            <p>噪声大多不是从墙上进来的，而是从门缝、穿墙管道与空调回风口漏进来。囚隐的静音清单从门框密封条开始，列出七处最容易被忽略的传声路径，并给出低成本的补救顺序。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="154">赞 154</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>陈工：</strong>清单里提到的回风软接确实常被省掉，效果差距非常明显。</p>
+              <p><strong>囚隐编辑部：</strong>这也是我们每次验收都会重点补测的一项。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="小户型" data-title="四十平米也能囚隐：三道帘幕与一块地台的分区实验">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=600&q=80"
+                 alt="四十平米小户型的囚隐分区，帘幕隔出的睡眠区与地台上的矮桌" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-08-30</span><span>小户型</span><span>阅读约 5 分钟</span></div>
+            <h3>四十平米也能囚隐：三道帘幕与一块地台的分区实验</h3>
+            <p>在小面积里做私密分区，帘幕比隔墙更诚实：展开时提供遮挡，收起时归还面积。我们在一块四十平米的房子里做了三道帘幕与一块地台的组合，测得空间使用效率提升约三成。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="177">赞 177</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>何小姐：</strong>帘幕的轨道和颜色怎么选，才不会显得像医院隔帘？</p>
+              <p><strong>囚隐编辑部：</strong>建议选亚麻或水洗棉材质，轨道贴顶隐藏，颜色与墙面同系即可。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="边界" data-title="囚隐的视线管理：让视线停在合适的位置">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80"
+                 alt="囚隐视线管理案例，斜向摆放的屏风遮挡了从客厅看向书桌的直接视线" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-07-22</span><span>边界</span><span>阅读约 4 分钟</span></div>
+            <h3>囚隐的视线管理：让视线停在合适的位置</h3>
+            <p>私密感的来源往往不是墙，而是视线被阻断的角度。把书桌斜向摆放三十度、在沙发背后加一道屏风、让卧室门错开客厅中心线，这三个小动作就能改变整个家的松弛程度。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="83">赞 83</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>郭先生：</strong>斜摆书桌这个建议太实用了，不装修也能马上试。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="光线" data-title="囚隐与季节：冬天把阳光留在椅子上，夏天把它挡在窗外">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80"
+                 alt="囚隐窗边阅读角，遮光帘与纱帘配合调节南北向窗户的入室光线" width="600" height="400" loading="lazy">
+          </div>
+          <div class="article-body">
+            <div class="article-meta"><span>2026-06-15</span><span>光线</span><span>阅读约 5 分钟</span></div>
+            <h3>囚隐与季节：冬天把阳光留在椅子上，夏天把它挡在窗外</h3>
+            <p>同一扇窗在一年里的表现差别很大。囚隐主张用双层帘与可调节的遮光角度，让冬天低角度的阳光落到常坐的椅子上，夏天高角度的直射光则被拦在窗外，室内温度与情绪都更稳定。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="112">赞 112</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box">
+              <p><strong>苏女士：</strong>冬天客厅那束光真的是全家的情绪来源。</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState" role="status">没有找到匹配的囚隐手记，请尝试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The Team</span>
+        <h2>关注囚隐落地细节的人</h2>
+        <p>囚隐团队由建筑、室内、灯光与声学背景的成员组成，每个人都在同一条标准下工作：交付可居住、可维护、可复制的私密空间。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80"
+               alt="囚隐联合创始人苏未，负责私密居住研究与项目把关" width="500" height="500" loading="lazy">
+          <div class="tc-body">
+            <h3>苏未</h3>
+            <span>联合创始人 / 主创设计师</span>
+            <br><button class="mini-btn author-btn" data-name="苏未" data-role="联合创始人，主导囚隐私密居住研究，完成百余个私宅与民宿项目。">查看简介</button>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80"
+               alt="囚隐灯光顾问程卓，负责夜间照明与光线分段设计" width="500" height="500" loading="lazy">
+          <div class="tc-body">
+            <h3>程卓</h3>
+            <span>灯光顾问</span>
+            <br><button class="mini-btn author-btn" data-name="程卓" data-role="灯光顾问，专注住宅夜间照明层次与低照度舒适度研究。">查看简介</button>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80"
+               alt="囚隐声学与施工顾问罗岩，负责静音构造与现场验收" width="500" height="500" loading="lazy">
+          <div class="tc-body">
+            <h3>罗岩</h3>
+            <span>声学与施工顾问</span>
+            <br><button class="mini-btn author-btn" data-name="罗岩" data-role="声学与施工顾问，长期跟进门窗密封、管道隔声与现场复测。">查看简介</button>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80"
+               alt="囚隐内容编辑黎野，负责囚隐手记与生活方式内容" width="500" height="500" loading="lazy">
+          <div class="tc-body">
+            <h3>黎野</h3>
+            <span>内容编辑</span>
+            <br><button class="mini-btn author-btn" data-name="黎野" data-role="内容编辑，负责囚隐手记的选题、访谈与整理工作。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于囚隐的常见问题</h2>
+        <p>如果你的问题不在这里，可以通过页面右下角的咨询入口与我们联系。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">囚隐服务覆盖哪些城市与类型？</button>
+          <div class="faq-a">目前囚隐在上海、杭州、成都、深圳设有常驻团队，其他城市可安排项目制协作。服务类型包括住宅改造、疗愈型民宿、独立书房与小型工作室，面积从 35 平方米到 200 平方米不等。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只做设计不做施工，囚隐的图纸能落地吗？</button>
+          <div class="faq-a">可以。囚隐会输出完整的施工图、节点详图与材料清单，并对合作施工方做两次技术交底。涉及隔音与照明这类容易走样的部分，我们会提供现场验收清单，确保图纸里的安静与光线被真正做出来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限时，囚隐建议先投入哪一部分？</button>
+          <div class="faq-a">我们的建议顺序是：门窗密封与门框处理、遮光与照明分层、可关闭的隔断。这三项对居住体验的提升最快、最耐久。软装与造型可以后置，等空间边界稳定后再慢慢补齐。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">囚隐设计会限制我的生活方式吗？</button>
+          <div class="faq-a">不会。囚隐强调“可开关的私密”，所有隔断、帘幕与灯光都设计成可随时打开或关闭的状态。空间支持你退隐，也支持你在需要时把家重新还给朋友和聚会。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从沟通到交付通常需要多久？</button>
+          <div class="faq-a">住宅类项目从访谈开始到施工图完成约需 6 至 8 周，加上施工周期，整体通常在 4 至 6 个月。民宿与工作室项目按体量另行评估，我们会在首次沟通时给出明确的时间表。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>开始一次关于囚隐的长谈</h2>
+          <p>告诉我们你的作息、你最怕被打扰的时刻，以及家里哪一处总是让你坐不住。囚隐会用一次四十分钟的访谈，先判断你的空间是否值得改造，再谈合作方式。</p>
+        </div>
+        <button class="btn btn-primary" id="openApply2">预约囚隐咨询</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>囚隐 QIUYIN</h4>
+        <p>专注私密隐居空间的品牌与设计工作室。以边界、光线与静默为线索，打造可退可藏的城市居所。</p>
+        <p>邮箱：hello@qiuyn.example<br>电话：400-820-1602</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#about">关于囚隐</a><br>
+        <a href="#design">空间设计</a><br>
+        <a href="#flow">合作流程</a><br>
+        <a href="#journal">囚隐手记</a>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <a href="#journal">囚隐与隔音</a><br>
+        <a href="#journal">囚隐与夜间照明</a><br>
+        <a href="#journal">小户型囚隐</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <p>工作室地址：杭州市西湖区文三路 88 号 3 层</p>
+        <p>工作时间：周一至周六 10:00–19:00</p>
+        <a href="#contact">预约咨询</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 囚隐 QIUYIN. 保留所有权利。</span>
+      <span>隐私政策 · 服务条款 · 隐私偏好设置</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约囚隐咨询</h3>
+    <p>填写以下信息，我们会在一个工作日内与你联系。</p>
+    <form id="applyForm" novalidate>
+      <div>
+        <label for="fName">称呼</label>
+        <input id="fName" name="name" type="text" placeholder="如：林女士" required>
+      </div>
+      <div>
+        <label for="fCity">所在城市</label>
+        <input id="fCity" name="city" type="text" placeholder="如：杭州" required>
+      </div>
+      <div>
+        <label for="fType">项目类型</label>
+        <select id="fType" name="type">
+          <option>住宅囚隐改造</option>
+          <option>疗愈型民宿</option>
+          <option>独立书房</option>
+          <option>小型工作室</option>
+        </select>
+      </div>
+      <div>
+        <label for="fMsg">想解决的问题</label>
+        <textarea id="fMsg" name="msg" placeholder="例如：卧室临街太吵，晚上睡不安稳"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorMask" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close-x" id="authorClose" aria-label="关闭简介弹窗">×</button>
+    <h3 id="authorTitle">作者简介</h3>
+    <p id="authorBody"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制，欢迎分享囚隐');
+      }).catch(function(){
+        showToast('复制失败，请手动保存当前地址');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('官网链接已复制，欢迎分享囚隐'); }
+      catch(err){ showToast('复制失败，请手动保存当前地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var list = document.getElementById('journalList');
+  var articles = Array.prototype.slice.call(list.querySelectorAll('.article'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var title = (a.getAttribute('data-title') || '').toLowerCase();
+      var tag = a.getAttribute('data-tag');
+      var text = a.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        a.style.display = '';
+        visible++;
+      }else{
+        a.style.display = 'none';
+      }
+    });
+    resultNote.textContent = '共 ' + visible + ' 篇囚隐手记';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 评论展开 */
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('is-on')){
+        n = n - 1;
+        btn.classList.remove('is-on');
+        btn.textContent = '赞 ' + n;
+        showToast('已取消点赞');
+      }else{
+        n = n + 1;
+        btn.classList.add('is-on');
+        btn.textContent = '赞 ' + n;
+        showToast('已点赞这篇囚隐手记');
+      }
+      btn.setAttribute('data-count', n);
+    }
+
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到你的囚隐清单' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('comment-btn')){
+      var box = btn.closest('.article-body').querySelector('.comment-box');
+      if(box){
+        var opened = box.classList.toggle('open');
+        btn.textContent = opened ? '收起评论' : '展开评论';
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(x){
+        x.classList.remove('open');
+        x.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorMask = document.getElementById('authorMask');
+  var authorTitle = document.getElementById('authorTitle');
+  var authorBody = document.getElementById('authorBody');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.author-btn');
+    if(!b) return;
+    authorTitle.textContent = b.getAttribute('data-name') + ' · 简介';
+    authorBody.textContent = b.getAttribute('data-role');
+    authorMask.classList.add('open');
+    document.getElementById('authorClose').focus();
+  });
+  function closeAuthor(){ authorMask.classList.remove('open'); }
+  document.getElementById('authorClose').addEventListener('click', closeAuthor);
+  authorMask.addEventListener('click', function(e){ if(e.target === authorMask) closeAuthor(); });
+
+  /* 预约弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var applyForm = document.getElementById('applyForm');
+  function openModal(){
+    modalMask.classList.add('open');
+    document.getElementById('fName').focus();
+  }
+  document.getElementById('openApply').addEventListener('click', openModal);
+  document.getElementById('openApply2').addEventListener('click', openModal);
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('open'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      modalMask.classList.remove('open');
+      authorMask.classList.remove('open');
+    }
+  });
+  applyForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName');
+    var city = document.getElementById('fCity');
+    if(!name.value.trim() || !city.value.trim()){
+      showToast('请先填写称呼与所在城市');
+      (!name.value.trim() ? name : city).focus();
+      return;
+    }
+    document.getElementById('modalTitle').textContent = '预约已提交';
+    showToast('已收到你的囚隐咨询预约，我们会尽快联系');
+    applyForm.reset();
+    setTimeout(function(){
+      modalMask.classList.remove('open');
+      document.getElementById('modalTitle').textContent = '预约囚隐咨询';
+    }, 1200);
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
